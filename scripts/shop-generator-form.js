@@ -640,11 +640,11 @@ function generateId() {
 }
 
 function getSystemConfig() {
-  return CONFIG.SF2E ?? {};
+  return CONFIG.SF2E ?? CONFIG.PF2E ?? {};
 }
 
 function getCoinsClass() {
-  const Coins = game.sf2e?.Coins;
+  const Coins = game.sf2e?.Coins ?? game.pf2e?.Coins;
   if (!Coins) throw new Error("SF2E Coins helper is not available.");
   return Coins;
 }

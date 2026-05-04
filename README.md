@@ -25,7 +25,7 @@ Copy the `sf2e-shop-generator` folder into your Foundry `Data/modules` directory
 ## Compatibility
 
 - Foundry VTT `14.360`, maximum major version `14`.
-- SF2E system `1.0.3`, maximum major version `1`.
+- SF2E system `1.1.1` or newer.
 
 ## Notes
 
